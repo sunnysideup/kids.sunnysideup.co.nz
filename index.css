@@ -100,6 +100,7 @@ input.good {
     opacity: 1;
     rotate: 3deg;
     border-radius: 25px;
+
 }
 input.bad {
     background-color: black!important;
