@@ -99,7 +99,7 @@ input:focus {
 input.good {
     opacity: 1;
     rotate: 3deg;
-    border-radius: 25px;
+
 
 }
 input.bad {
@@ -107,7 +107,6 @@ input.bad {
     opacity: 0.7;
     color: #fff!important;
     rotate: 3deg;
-    border-radius: 25px;
 }
 
 ::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
